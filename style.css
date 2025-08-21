@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Press Start 2P', monospace;
+    background: linear-gradient(to bottom, #000000, #333333);
+    color: #ffffff;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.loading-screen {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #000000;
+}
+
+.loading-screen h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    animation: blink 1s infinite;
+}
+
+.loading-screen button {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 10px 20px;
+    background: #fcd12a;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+header, section, footer {
+    margin: 40px auto;
+    max-width: 800px;
+    text-align: center;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+a {
+    color: #fcd12a;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 12px;
+    }
+
+    .loading-screen h1 {
+        font-size: 1.5rem;
+    }
+
+    .loading-screen button {
+        font-size: 0.8rem;
+        padding: 8px 16px;
+    }
+}
